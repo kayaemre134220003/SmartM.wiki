@@ -46,3 +46,6 @@ Sırasıyla; Menu > Preferences > Raspberry Pi Configuration > Interfaces pencer
 
 
 
+
+asdasdsa
+asdasd
