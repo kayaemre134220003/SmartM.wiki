@@ -1,5 +1,3 @@
-2	Raspery pi kurulumu
- 
 2.1	1-Sd Formatter
 En az 8 GB hafızalı SD kart seçilmelidir. Ve bu karta aşağıdaki program aracılığıyla format atılmalıdır.
 https://www.sdcard.org/downloads/formatter_4/
@@ -21,31 +19,3 @@ Ayrıca, işletim sisteminde VNC arayüzünü etkinleştirmek gerekmektedir.
 Sırasıyla; Menu > Preferences > Raspberry Pi Configuration > Interfaces penceresinden VNC ve SSH ikonunu aktif etmek gerekmektedir.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-asdasdsa
-asdasd
