@@ -4,6 +4,7 @@ AKILI AYNA PROJESİ
 
 Şekil 1: Proje Blok Diagramı
 
+![image](https://user-images.githubusercontent.com/105670080/168817543-8b7f1c8e-1eac-4289-9830-84eed7d0ff9c.png)
 Tablo 1: Projede Kullanılan Malzemeler
 
 Projede Kullanılan Malzemeler	Projede Kullanım Amacı
