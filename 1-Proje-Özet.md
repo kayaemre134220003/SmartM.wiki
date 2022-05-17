@@ -1,5 +1,7 @@
 AKILI AYNA PROJESİ
  
+![SmartM](https://user-images.githubusercontent.com/105670080/168817344-02e161f3-01d0-4e8c-8790-59e27876b7fe.png)
+
 Şekil 1: Proje Blok Diagramı
 
 Tablo 1: Projede Kullanılan Malzemeler
