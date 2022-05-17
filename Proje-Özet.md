@@ -1,7 +1,4 @@
 AKILI AYNA PROJESİ
-
-1	Proje Özet
-
  
 Şekil 1: Proje Blok Diagramı
 
