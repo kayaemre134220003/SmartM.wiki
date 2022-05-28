@@ -226,7 +226,7 @@ Sitede Guide başlığı altındaki adımları uygulayarak projeye Google Assist
 
 [Before the first start](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Beforethefirststart)
 
-Magical [Tools](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) and Updating
+[Magical Tools and Updating](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) 
 
 
 Not: 
