@@ -9,6 +9,8 @@ https://www.sdcard.org/downloads/formatter_4/
 İşletim sisteminin yükleneceği SD kart, uygulamanın çalıştırıldığı bilgisayar donanımına takılır. 
 Raspberry Pi Imager’de ilgili SD kart seçilerek uygulamanın önerdiği son sürüm işletim sistemi SD karta yüklenir.
 
+https://www.raspberrypi.com/software/
+
 ![image](https://user-images.githubusercontent.com/105670080/170833865-6ce409d6-9ab7-46e3-91bf-2a064a3e4b6a.png)
 
 **3. VNC Server Kurulumu**
