@@ -213,6 +213,15 @@ Bu sitede detaylı olarak anlatım verilmiştir.
 
 https://wiki.bugsounet.fr/en/MMM-GoogleAssistant
 
+Sitede Guide başlığı altındaki adımları uygulayarak projeye Google Assistant API eklenir.
+
+[Installation](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Installation)
+[Credentials Setup](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/SetupCredentials)
+[Configuration](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Configuration)
+[Extented plugins](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/ExtentedPlugins)
+[Before the first start](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Beforethefirststart)
+Magical [Tools](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) and Updating
+
 
 
 
