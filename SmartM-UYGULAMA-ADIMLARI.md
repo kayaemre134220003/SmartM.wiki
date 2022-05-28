@@ -210,6 +210,7 @@ Cihaz yeniden başlatılır ve uyku modunun kapandığı gözlenir.
 
 SmartM Akıllı Ayna projesine Google Assistant API eklemek için aşağıda verilen sitedeki bilgiler kullanılacaktır.
 Bu sitede detaylı olarak anlatım verilmiştir.
+Ben bu kısımda sadece dikkat edilmesi gereken hususları belirteceğim.
 
 https://wiki.bugsounet.fr/en/MMM-GoogleAssistant
 
@@ -226,6 +227,8 @@ Sitede Guide başlığı altındaki adımları uygulayarak projeye Google Assist
 [Before the first start](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Beforethefirststart)
 
 Magical [Tools](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) and Updating
+
+
 
 
 
