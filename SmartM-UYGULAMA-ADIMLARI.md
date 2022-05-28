@@ -206,8 +206,12 @@ Ardından CTRL+X ile sistemden çıkılır E+Enter ile sistem kaydedilir
 Cihaz yeniden başlatılır ve uyku modunun kapandığı gözlenir.
 
 
+# Akıllı Ayna Uygulamasına Google Assistant API ekleme
 
+SmartM Akıllı Ayna projesine Google Assistant API eklemek için aşağıda verilen sitedeki bilgiler kullanılacaktır.
+Bu sitede detaylı olarak anlatım verilmiştir.
 
+https://wiki.bugsounet.fr/en/MMM-GoogleAssistant
 
 
 
