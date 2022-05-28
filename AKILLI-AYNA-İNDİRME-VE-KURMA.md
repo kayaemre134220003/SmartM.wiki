@@ -149,7 +149,7 @@ Uyku modunu kapatmak için aşağıdaki kod satırları kullanılmalıdır.
 
 **Terminal kısmına;**
 
-İşletim sisteminin konfigürasyonlarının tutulduğu dosyayı açmakiçin `sudo nano /etc/lightdm/lightdm.conf ` kod satırı yazılır.
+İşletim sisteminin konfigürasyonlarının tutulduğu dosyayı açmak için `sudo nano /etc/lightdm/lightdm.conf ` kod satırı yazılır.
 
 Terminal ekranına gelen dosyanın _Default _kısmına  `” xserver-command=X -s 0 dpms ” ` kod satırı eklenir.
 
