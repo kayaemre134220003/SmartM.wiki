@@ -1,4 +1,4 @@
-# 1. PROJE ÖZETİ
+# PROJE ÖZETİ
 Projede kullanılan malzemeler ve projenin blok diyagramı aşağıdadır.
 İnsanlık için bilgi ve bilginin kontrolü çok önemlidir. Güne başlamadan önce gündelik bilgileri elde edip günü bu bilgilere göre planlamak faydalı olacaktır. Ayrıca önemli notları/toplantıları hatırlamak işlerin aksatılmasının önüne geçecektir.
 Çoğu insan güne elini yüzünü yıkayıp aynaya bakarak başlar. Bu, güne dinç başlamak için önemlidir. 
@@ -14,7 +14,7 @@ Ayrıca Google Assistant kullanılarak ses komutlarıyla cihaz ses kontrollü bi
 
 Projede Kullanılan Malzemeler Projede Kullanım Amacı Raspberry Pi 2B modeli Projede Kullanılacak Mikrokontrolcü Orijinal Raspberry Pi 7” Dokunmatik Ekran Projede kullanılacak Ekran Mikro SD Kart Min. 8GB İşletim Sistemi Kurulumunda Kullanılacak Ethernet Kablosu 2 mt İnternet Bağlantısı için USB Mikrofon Ses Algılaması için Hoparlör Ses çıkışı İçin Reflekte Cam 15cm x 20cm Projede Kullanılacak Cam
 
-# 2. RASPBERRY Pİ İŞLETİM SİSTEMİ KURULUMU
+# RASPBERRY Pİ İŞLETİM SİSTEMİ KURULUMU
 
 ## 1. SdFormatter
 
@@ -44,7 +44,7 @@ Sırasıyla;
 Ayrıca, işletim sisteminde VNC arayüzünü etkinleştirmek gerekmektedir.
 Sırasıyla; `Menu > Preferences > Raspberry Pi Configuration > Interfaces` penceresinden VNC ve SSH ikonunu aktif etmek gerekmektedir.
 
-# 3. AKILLI AYNA PROJESİNİN İNDİRİLMESİ VE KURULUM AYARLARI
+# AKILLI AYNA PROJESİNİN İNDİRİLMESİ VE KURULUM AYARLARI
 
 ## 1. Akıllı Ayna Uygulamasının İndirilmesi
 
