@@ -1,5 +1,4 @@
-                     **PROJE ÖZETİ**
-Projede kullanılan malzemeler ve projenin blok diyagramı aşağıdadır.
+ Projede kullanılan malzemeler ve projenin blok diyagramı aşağıdadır.
 İnsanlık için bilgi ve bilginin kontrolü çok önemlidir. Güne başlamadan önce gündelik bilgileri elde edip günü bu bilgilere göre planlamak faydalı olacaktır. Ayrıca önemli notları/toplantıları hatırlamak işlerin aksatılmasının önüne geçecektir.
 Çoğu insan güne elini yüzünü yıkayıp aynaya bakarak başlar. Bu, güne dinç başlamak için önemlidir. 
 Bu proje kapsamında; önemli bilgileri bize hatırlatacak Akıllı Ayna teknolojisi geliştirilmesi hedeflenmektedir. Bu proje; güne zinde başlamanın yanı sıra planlı başlamamızı ve gündelik bilgileri elde ederek devam etmemizi sağlayacaktır. Akıllı Ayna projesi; Konum Bilgisi, Hava Durumu Bilgisi, Haberler, Saat, Tarih, Mailler, Günlük Faaliyetler, Önemli Notlar vb. gündelik bilgileri sunacaktır.
