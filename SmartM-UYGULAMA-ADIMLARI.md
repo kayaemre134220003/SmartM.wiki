@@ -14,7 +14,37 @@ Ayrıca Google Assistant kullanılarak ses komutlarıyla cihaz ses kontrollü bi
 
 Projede Kullanılan Malzemeler Projede Kullanım Amacı Raspberry Pi 2B modeli Projede Kullanılacak Mikrokontrolcü Orijinal Raspberry Pi 7” Dokunmatik Ekran Projede kullanılacak Ekran Mikro SD Kart Min. 8GB İşletim Sistemi Kurulumunda Kullanılacak Ethernet Kablosu 2 mt İnternet Bağlantısı için USB Mikrofon Ses Algılaması için Hoparlör Ses çıkışı İçin Reflekte Cam 15cm x 20cm Projede Kullanılacak Cam
 
-## AKILLI AYNA PROJESİNİN İNDİRİLMESİ
+# RASPBERRY Pİ İŞLETİM SİSTEMİ KURULUMU
+
+**1. SdFormatter**
+
+En az 8 GB hafızalı SD kart seçilmelidir. Ve bu karta aşağıdaki program aracılığıyla format atılmalıdır.
+
+https://www.sdcard.org/downloads/formatter_4/
+
+**2. Raspbian İşletim Sistemi**
+
+İşletim sisteminin yükleneceği SD kart, uygulamanın çalıştırıldığı bilgisayar donanımına takılır. 
+Raspberry Pi Imager’de ilgili SD kart seçilerek uygulamanın önerdiği son sürüm işletim sistemi SD karta yüklenir.
+
+https://www.raspberrypi.com/software/
+
+![image](https://user-images.githubusercontent.com/105670080/170833865-6ce409d6-9ab7-46e3-91bf-2a064a3e4b6a.png)
+
+**3. VNC Server Kurulumu**
+
+Akıllı ayna donanımını VNC Server kullanarak uzaktan erişebilir hale getirmeliyiz. Bu uygulama, proje geliştirilmesinde çok faydalı olacaktır.
+Raspberry Pi OS işletim sistemine uygulamayı indirmek için Terminal ekranı açılır.
+Sırasıyla;
+
+`sudo apt-get update //İşletim sistemini güncellemek için.`
+
+`sudo apt-get install realvnc-vnc-server //Uygulamayı indirmek için.`
+
+Ayrıca, işletim sisteminde VNC arayüzünü etkinleştirmek gerekmektedir.
+Sırasıyla; `Menu > Preferences > Raspberry Pi Configuration > Interfaces` penceresinden VNC ve SSH ikonunu aktif etmek gerekmektedir.
+
+# AKILLI AYNA PROJESİNİN İNDİRİLMESİ
 
 Aşağıdaki siteden orjinal magicmirror eklentisini kurmamız gerekiyor. Buradaki paylaşımda basit bir Akıllı Ayna uygulaması var. Biz bu uygulamayı kendi isteğimize göre konfigüre edeceğiz.
 
