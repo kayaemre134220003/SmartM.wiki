@@ -229,6 +229,13 @@ Sitede Guide başlığı altındaki adımları uygulayarak projeye Google Assist
 Magical [Tools](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) and Updating
 
 
+Not: 
+9. Otomatik Başlatma Komutları başlığına detaylı açıklama eklenecek.
+Akıllı Ayna Uygulamasına Google Assistant API ekleme başlığının altına dikkat edilmesi gerekenler girilecek.
+
+
+
+
 
 
 
