@@ -44,7 +44,9 @@ Sırasıyla;
 Ayrıca, işletim sisteminde VNC arayüzünü etkinleştirmek gerekmektedir.
 Sırasıyla; `Menu > Preferences > Raspberry Pi Configuration > Interfaces` penceresinden VNC ve SSH ikonunu aktif etmek gerekmektedir.
 
-# AKILLI AYNA PROJESİNİN İNDİRİLMESİ
+# AKILLI AYNA PROJESİNİN İNDİRİLMESİ VE KURULUM AYARLARI
+
+## 1. Akıllı Ayna Uygulamasının İndirilmesi
 
 Aşağıdaki siteden orjinal magicmirror eklentisini kurmamız gerekiyor. Buradaki paylaşımda basit bir Akıllı Ayna uygulaması var. Biz bu uygulamayı kendi isteğimize göre konfigüre edeceğiz.
 
@@ -69,7 +71,7 @@ https://docs.magicmirror.builders/getting-started/installation.html
 * Uygulama Başlatılır
 `npm run start`
 
-## AKILLI AYNA KURULUM AYARLARI
+## 2. Kurulum Ayarları
 
 Terminalde kullanacağımız 2 komut satırı olacak.
 
@@ -83,12 +85,12 @@ Yakınlaştırmak için **_CTRL  -_**
 
 Default ayar için **_CTRL 0_**
 
-### 1. Uygulama Dilinin TR Ayarı
+### 3. Uygulama Dilinin TR Ayarı
 
 Raspbian işletim sisteminde _“Raspberry Pi Configuration”_ penceresinde _“Localisation”_ başlığındaki _“Locale”_ ve _“Keyboard”_ ayarları Türkçe yapılır. 
 Daha sonra,  **MagicMirror** uygulamasının içerisinde yer alan **Config.js** dosyasının içerisinde _“Language”_ modülünde _“en” _yerine _“tr”_ yazılır.
 
-### 2. Takvim Bağlantısı 
+### 4. Takvim Bağlantısı 
 Bu ayarda kişisel takvim ayarları yapılmaktadır. Bu çalışmada google takvimde yayınlanan Türkiye'deki Resmi Tatiller ve Özel Günleri gösteren takvim kullanılmıştır.
 
 _https://calendar.google.com/calendar/ical/tr.turkish%23holiday%40group.v.calendar.google.com/public/basic.ics_
@@ -99,7 +101,7 @@ Projeye bu takvimi eklemek için; yukarıdaki _"ics"_ uzantılı _url_ , **Confi
 Not!:"Bu link google takvimden alınmıştır.Resmi tatil ve özel günleri göstermektedir.
 Kişisel takvim ayarlarınızı eklemek için google hesabınızla giriş yaptıktan sonra takvim-ayarlar kısmından _"ics"_ uzantılı adresi kopyalayarak aynı yere yapıştırınız.
 
-### 3. Ekran Merkezine Yazı Yazdırılması
+### 5. Ekran Merkezine Yazı Yazdırılması
 
 _/home/pi/MagicMirror/modules/default/Helloworld_ dosyasının içerisinde **helloworld.js** text editör ile açılır.
 
@@ -113,13 +115,13 @@ _"Position:" _registerine _“bottom_bar”_ yazılarak ilgili yazının alt mer
 
 Örneğin: ( modüle: “helloworld”, position: “bottom_bar”)
 
-### 4. Zamana Göre Çıkan Yazıların Ayarı
+### 6. Zamana Göre Çıkan Yazıların Ayarı
 
 _/home/pi/MagicMirror/modules/default/compliments_ dosyasının içerisinde **compliment.js** text editör ile açılır. 
 
 _“Compliments:”_ registerindeki _“anytime:”_, _“morning:”_, _“afternoon:”_, _“evening:”_ registerlerine, sabah öğle ve akşamları ekranda görüntülenmesi istenilen yazılar girilir.
 
-### 5. Haberler Bağlantısı
+### 7. Haberler Bağlantısı
 
 Haberler bilgisinin projeye eklenmesi içi,  _xml_ uzantılı _url_ kodunun elde edilmesi gerekmektedir.
 Burada istediğimiz kaynaktan _xml_ uzantılı haber başlıklarını alabiliriz.
@@ -129,7 +131,7 @@ url: "http://www.haberturk.com/rss/manset.xml"
 
 Projeye bu takvimi eklemek için; yukarıdaki _"xml"_ uzantılı _url_, **Config.js** dosyasının içerisinde _“Newsfeed”_ modülünde _"url:"_ kısmına yapıştırılır.
 
-### 6. Hava Durumu Ayarları 
+### 8. Hava Durumu Ayarları 
 
 Havadurumu bilgisinin projeye eklenmesi bulunduğumuz şehrin http://www.openweathermap.org/ sitesindeki ID ve APK keylerini öğrenmemiz gerekmektedir.
 
@@ -161,7 +163,7 @@ Projeye Havadurumu bilgisini eklemek için yukarıda elde ettiğimiz şehir ID v
 
 Örneğin: locationID: "745042", apiKey: "b2a809c4376ca5e46c936483368ef0e3"
 
-### 7. Otomatik Başlatma Komutları /Bu kısmı net olarak açıklamak gerekiyor.i
+### 9. Otomatik Başlatma Komutları /Bu kısmı net olarak açıklamak gerekiyor.i
 
 Temel olarak hazırlanan ve konfigürasyonu yapılan uygulamayı sistem her açıldığında otomatik olarak çalıştırmak gerekmektedir.
 
@@ -187,7 +189,7 @@ Ardından CTRL+X ile sistemden çıkılır E+Enter ile sistem kaydedilir
 `reboot`
 
 
-### 8. Ekran Koruyucuyu Kapatma
+### 10. Ekran Koruyucuyu Kapatma
 
 Kullanılan işletim sistemi kendini otomatik olarak uyku moduna almaktadır. Projenin uygunluğu için uyku modunun kapatılması gerekmektedir.
 
