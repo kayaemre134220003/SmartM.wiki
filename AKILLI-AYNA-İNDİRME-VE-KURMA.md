@@ -1,4 +1,4 @@
-## AKILLI AYNA İNDİRİLMESİ
+## AKILLI AYNA PROJESİNİN İNDİRİLMESİ
 
 Aşağıdaki siteden orjinal magicmirror eklentisini kurmamız gerekiyor. Buradaki paylaşımda basit bir Akıllı Ayna uygulaması var. Biz bu uygulamayı kendi isteğimize göre konfigüre edeceğiz.
 
