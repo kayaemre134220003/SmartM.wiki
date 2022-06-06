@@ -13,12 +13,14 @@ Ayrıca Google Assistant kullanılarak ses komutlarıyla cihaz ses kontrollü bi
 
 ## Sistemin Kurulumu
 
-     Projede gündelik bilgilerin internet aracılığıyla alınması gerekmektedir. İnternetten alınan veriyi anlamlandırabilmek ve kullanıcıya erişimini sağlamak için mikroişlemcili kartlar kullanılacaktır. Projede Birleşik Krallık’ta bulunan Raspberry Pi vakfı tarafından geliştirilen Raspberry Pi2 modeli kullanılacaktır. Raspberry Pi cihazı [single-board computer] (SBC)'dir. Birçok özelliği konnektörler vasıtasıyla kullanıcıya sunulmuştur. (HDMI, USB, SD Kart, Display Bağlantısı vs). Raspberry Pi cihazındaki bilgileri kullanıcıya eriştirebilmek için Display Bağlantısı aracılığıyla Raspberry Pi firmasının orijinal ekranı olan “7” inch Dokunmatik Ekran” kullanılmıştır. Kullanılan ekranın firmanın orjinal ekranı olması görüntünün kalitesi açısından önem arz etmektedir.
-     Bilgileri göstermesi için kullanılacak ekrana ayna özelliğini kazandırmak için 15x20 Cm'lik reflekte cam kullanılacaktır. Bu cam, Raspberry pi cihazının bilgilerini sunduğu Display ekranının hemen önüne yerleştirilir. Refkelte camlar, arka planlarının siyah olduğu durumlarda ayna özelliği taşırken beyaz renkli ışıkların olduğu yerlerde ise ayna özelliğini yitirecektir. Reflakte camın arkasına yerleştirilen ekranın arka planı siyah olacak, bilgiler ise beyaz renkte olacaktır. Bu sayede bilgilerin olduğu kısımlar aynada net bir şekilde görünürken, bilgilerin olmadığı kısımlarda ayna özelliği maksimum seviyede olacaktır.
-     Akıllı ayna sistemine ses komutu ile kontrol etmek için mikrofon kullanılacaktır. Raspberry pi cihazının mikrofon girişi olmadığı için USB özelliğiyle çalışan Mikrofon kullanılmıştır.
-     Verilen ses komutuna karşılık verilen sesi duymak için ses çıkışına Hoparlör bağlanmalıdır.
-     8 Gb'lik hafıza kartını Raspberry pi cihazının SD Kart girişine takılmalıdır.
-     Raspberry pi 2 modelinde Wi-Fi özelliği olmadığı için cihazı internete bağlamak için 2 mt uzunluğunda ethernet kablosu ile internet erişimi sağlanmalıdır.     
+* Projede gündelik bilgilerin internet aracılığıyla alınması gerekmektedir. İnternetten alınan veriyi anlamlandırabilmek ve kullanıcıya erişimini sağlamak için mikroişlemcili kartlar kullanılacaktır. Projede Birleşik Krallık’ta bulunan Raspberry Pi vakfı tarafından geliştirilen Raspberry Pi2 modeli kullanılacaktır. Raspberry Pi cihazı [single-board computer] (SBC)'dir. Birçok özelliği konnektörler vasıtasıyla kullanıcıya sunulmuştur. (HDMI, USB, SD Kart, Display Bağlantısı vs). 
+* Raspberry Pi cihazındaki bilgileri kullanıcıya eriştirebilmek için Display Bağlantısı aracılığıyla Raspberry Pi firmasının orijinal ekranı olan “7” inch Dokunmatik Ekran” kullanılmıştır. Kullanılan ekranın firmanın orjinal ekranı olması görüntünün kalitesi açısından önem arz etmektedir.
+* Bilgileri göstermesi için kullanılacak ekrana ayna özelliğini kazandırmak için 15x20 Cm'lik reflekte cam kullanılacaktır. Bu cam, Raspberry pi cihazının bilgilerini sunduğu Display ekranının hemen önüne yerleştirilir. Reflekte camlar, arka planlarının siyah olduğu durumlarda ayna özelliği taşırken beyaz renkli ışıkların olduğu yerlerde ise ayna özelliğini yitirecektir. Reflakte camın arkasına yerleştirilen ekranın arka planı siyah olacak, bilgiler ise beyaz renkte olacaktır. Bu sayede bilgilerin olduğu kısımlar aynada net bir şekilde görünürken, bilgilerin olmadığı kısımlarda ayna özelliği maksimum seviyede olacaktır.
+* Akıllı ayna sistemine ses komutu ile kontrol etmek için mikrofon kullanılacaktır. Raspberry pi cihazının mikrofon girişi olmadığı için USB özelliğiyle çalışan Mikrofon kullanılmıştır.
+* Verilen ses komutuna karşılık verilen sesi duymak için ses çıkışına Hoparlör bağlanmalıdır.
+* 8 Gb'lik hafıza kartını Raspberry pi cihazının SD Kart girişine takılmalıdır.
+* Raspberry pi 2 modelinde Wi-Fi özelliği olmadığı için cihazı internete bağlamak için 2 mt uzunluğunda ethernet kablosu ile internet erişimi sağlanmalıdır. 
+    
 Gerekli bağlantıları ve entegrasyonu sağladıktan sonra projenin yazılım aşaması için bir sonraki aşamaya geçilmesi gerekmektedir.
 
 # RASPBERRY Pİ İŞLETİM SİSTEMİ KURULUMU
