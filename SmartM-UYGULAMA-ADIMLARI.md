@@ -172,11 +172,16 @@ Projeye Havadurumu bilgisini eklemek için yukarıda elde ettiğimiz şehir ID v
 
 Örneğin: locationID: "745042", apiKey: "b2a809c4376ca5e46c936483368ef0e3"
 
-### 9. Otomatik Başlatma Komutları /Bu kısmı net olarak açıklamak gerekiyor.i
+### 9. Otomatik Başlatma Komutları /Bu kısmı net olarak açıklamak gerekiyor.
 
 Temel olarak hazırlanan ve konfigürasyonu yapılan uygulamayı sistem her açıldığında otomatik olarak çalıştırmak gerekmektedir.
 
-Bu işlemi yapabilmek için aşağıdaki kod satırları kullanılmalıdır.
+Bu işlemi yapabilmek için PM2 eklentisi kullanılacaktır.
+
+PM2, Node.js uygulamalarını çalıştırmak ve yönetmek için kullanılan Process Management Module'ün kısaltmasıdır. 
+
+PM2 eklentisini kurmak için aşağıdaki adımlar uygulanır.
+
 
 **Terminal kısmına;**
 
