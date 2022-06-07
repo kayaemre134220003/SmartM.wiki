@@ -243,10 +243,12 @@ Sitede Guide başlığı altındaki adımları uygulayarak projeye Google Assist
 [Magical Tools and Updating](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) 
 
 **Dikkat Edilmesi Gerekenler**
--Öncelikle Guide başlığı altındaki maddeler sırasıyla yapılmalı.
--İçerikteki bilgiler girilirken, kendinize ait olması gerekenler ve geliştiriciye ait olan bilgileri birbirine karıştırmamaya dikkat edilmeli.
+* Öncelikle Guide başlığı altındaki maddeler sırasıyla yapılmalı.
+
+* İçerikteki bilgiler girilirken, kendinize ait olması gerekenler ve geliştiriciye ait olan bilgileri birbirine karıştırmamaya dikkat edilmeli.
 Örneğin  [Credentials Setup](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/SetupCredentials) başlığında  **Authorized redirect URIs** kısmında geliştiricinin mail adresi girilmeli. Ben burada kendi mail adresimi girdiğim için bu [Before the first start](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Beforethefirststart) aşamasını yapamamıştım.
-- GoogleAssistant eklentisini çalıştırmak için ekstra eklentiler gerekli. [Extented plugins](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/ExtentedPlugins) başlığında en altta yazılan notu dikkatli okumak gerekli. GoogleAssistant kullanmak için Gateway, EXT-Detector ve EXT-Alert eklentilerinin de indirilmesi gerektiği yazıyor. Ben buradaki açıklamayı dikkat etmemiştim ve bu yüzden uygulamayı çalıştıramamıştım.
+
+* GoogleAssistant eklentisini çalıştırmak için ekstra eklentiler gerekli. [Extented plugins](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/ExtentedPlugins) başlığında en altta yazılan notu dikkatli okumak gerekli. GoogleAssistant kullanmak için Gateway, EXT-Detector ve EXT-Alert eklentilerinin de indirilmesi gerektiği yazıyor. Ben buradaki açıklamayı dikkat etmemiştim ve bu yüzden uygulamayı çalıştıramamıştım.
 
 Genel olarak Rehber yazıyı dikkatlice okuyup dikkatlice uygulamak gerekiyor. Başka bir sorunla karlılaşmadan uygulamayı doğru bir şekilde çalıştırdım.
 
