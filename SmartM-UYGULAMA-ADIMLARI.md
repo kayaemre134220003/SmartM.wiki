@@ -172,7 +172,7 @@ Projeye Havadurumu bilgisini eklemek için yukarıda elde ettiğimiz şehir ID v
 
 Örneğin: locationID: "745042", apiKey: "b2a809c4376ca5e46c936483368ef0e3"
 
-### 9. Otomatik Başlatma Komutları /Bu kısmı net olarak açıklamak gerekiyor.
+### 9. Otomatik Başlatma Komutları
 
 Temel olarak hazırlanan ve konfigürasyonu yapılan uygulamayı sistem her açıldığında otomatik olarak çalıştırmak gerekmektedir.
 
@@ -242,10 +242,16 @@ Sitede Guide başlığı altındaki adımları uygulayarak projeye Google Assist
 
 [Magical Tools and Updating](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Tools) 
 
+**Dikkat Edilmesi Gerekenler**
+-Öncelikle Guide başlığı altındaki maddeler sırasıyla yapılmalı.
+-İçerikteki bilgiler girilirken, kendinize ait olması gerekenler ve geliştiriciye ait olan bilgileri birbirine karıştırmamaya dikkat edilmeli.
+Örneğin  [Credentials Setup](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/SetupCredentials) başlığında  **Authorized redirect URIs** kısmında geliştiricinin mail adresi girilmeli. Ben burada kendi mail adresimi girdiğim için bu [Before the first start](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/Beforethefirststart) aşamasını yapamamıştım.
+- GoogleAssistant eklentisini çalıştırmak için ekstra eklentiler gerekli. [Extented plugins](https://wiki.bugsounet.fr/en/MMM-GoogleAssistantv4/ExtentedPlugins) başlığında en altta yazılan notu dikkatli okumak gerekli. GoogleAssistant kullanmak için Gateway, EXT-Detector ve EXT-Alert eklentilerinin de indirilmesi gerektiği yazıyor. Ben buradaki açıklamayı dikkat etmemiştim ve bu yüzden uygulamayı çalıştıramamıştım.
 
-Not: 
-9. Otomatik Başlatma Komutları başlığına detaylı açıklama eklenecek.
-Akıllı Ayna Uygulamasına Google Assistant API ekleme başlığının altına dikkat edilmesi gerekenler girilecek.
+Genel olarak Rehber yazıyı dikkatlice okuyup dikkatlice uygulamak gerekiyor. Başka bir sorunla karlılaşmadan uygulamayı doğru bir şekilde çalıştırdım.
+
+Umarım faydalı bir yazı olmuştur. Projeyi yapacaklara şimdiden kolaylıklar diliyorum.
+
 
 
 
