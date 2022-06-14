@@ -25,7 +25,7 @@ Gerekli bağlantıları ve entegrasyonu sağladıktan sonra projenin yazılım a
 
 # RASPBERRY Pİ İŞLETİM SİSTEMİ KURULUMU
 
-## 1. SdFormatter## 
+## 1. SdFormatter
 
 En az 8 GB hafızalı SD kart seçilmelidir. Ve bu karta aşağıdaki program aracılığıyla format atılmalıdır.
 
