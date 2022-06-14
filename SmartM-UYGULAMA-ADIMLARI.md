@@ -152,7 +152,7 @@ Havadurumu bilgisinin projeye eklenmesi bulunduğumuz şehrin http://www.openwea
 
 * İlgili şehire giriş yapıldığında arama çubuğundaki son 6 kod şehrin ID bilgisidir. Örneğin: https://openweathermap.org/city/745042
 
-** APK key için**
+**APK key için;**
 
 Bu key, projelerde veya herhangi bir yerde kullanılması için kullanıcıya özel olarak üretilen açık kaynaklı kodlardır.
 Bu kodu almak için;
